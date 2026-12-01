@@ -1,0 +1,53 @@
+{
+  "company": "PerfectFit Inc",
+  "role": "Frontend Engineer",
+  "location": "Remote — United States",
+  "seniority": "Not stated in the job description",
+  "requiredSkills": [
+    "React",
+    "TypeScript",
+    "Next.js",
+    "Tailwind CSS",
+    "CSS",
+    "HTML",
+    "JavaScript",
+    "Accessibility",
+    "Git",
+    "GitHub"
+  ],
+  "preferredSkills": [
+    "GraphQL",
+    "REST APIs"
+  ],
+  "keywords": [
+    "css",
+    "location",
+    "united",
+    "states",
+    "salary",
+    "published",
+    "2026-12-01",
+    "builds",
+    "scheduling",
+    "software",
+    "healthcare",
+    "clinics",
+    "own",
+    "patient-facing",
+    "booking"
+  ],
+  "salaryMentioned": "$90,000 – $120,000",
+  "sourceFile": "examples/adversarial/perfect-match.md",
+  "postedDate": "2026-12-01",
+  "postedAgeDays": 0,
+  "sourceUrl": null,
+  "minYears": 2,
+  "verdict": "Apply with proof — not send-ready",
+  "verdictReason": "Fix before sending: email (TODO); phone (TODO); work authorisation (TODO); salary expectation (TODO); start date (TODO); notice period (TODO); 15 screening answer(s) need review.",
+  "band": "High",
+  "titleMatch": false,
+  "evidencedCoverage": 100,
+  "internalKeywordEstimate": 100,
+  "scanScore": 75,
+  "fitScore": 93
+}

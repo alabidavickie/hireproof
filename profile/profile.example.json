@@ -1,0 +1,159 @@
+{
+    "availability": {
+        "notice_period": "TODO \u2014 e.g. 'Available immediately' or '2 weeks notice'",
+        "start_date": "TODO \u2014 e.g. 'Immediately'",
+        "work_authorisation": {
+            "nigeria": "TODO \u2014 citizen / resident status in Nigeria",
+            "requires_sponsorship_now_or_future": "TODO \u2014 Yes / No, truthfully",
+            "united_states": "TODO \u2014 e.g. 'Not authorised to work in the US; applying for fully remote roles performed from Nigeria' \u2014 fill in truthfully. Do NOT claim US work authorisation you do not have."
+        }
+    },
+    "education": [
+        {
+            "detail": "TODO \u2014 degree / institution / year, only if true",
+            "field": "TODO",
+            "institution": "TODO",
+            "year": "TODO"
+        }
+    ],
+    "evidence_links": {
+        "github": "TODO \u2014 https://github.com/<username>",
+        "linkedin": "TODO \u2014 https://www.linkedin.com/in/<username>",
+        "portfolio": "TODO \u2014 https://<your-portfolio>",
+        "projects": [
+            "TODO \u2014 link to a real repo / live site, with a one-line description of what YOU built"
+        ]
+    },
+    "experience": [
+        {
+            "bullets": [
+                "Evaluated AI-generated code and user interfaces for correctness, responsiveness and usability.",
+                "TODO \u2014 add 2-4 more bullets, each a real thing you did, with real outcomes only"
+            ],
+            "company": "Freelance",
+            "end": "Present",
+            "location": "Lagos, Nigeria (Remote)",
+            "role": "Frontend Developer",
+            "start": "2024-10"
+        }
+    ],
+    "identity": {
+        "email": "TODO \u2014 your email address",
+        "location": "Lagos, Nigeria",
+        "name": "Abiodun Alabi",
+        "phone": "TODO \u2014 your phone number, with country code",
+        "timezone": "Africa/Lagos (WAT, UTC+1)",
+        "title": "Frontend Developer"
+    },
+    "other_experience": [
+        {
+            "detail": "Recorded 1,000+ voice clips over 120+ logged hours (Oct 2025 \u2013 Jan 2026). Kept here as background only \u2014 HireProof does NOT put this on a software-engineering resume unless you ask it to.",
+            "role": "Voice Data Contributor",
+            "where": "Silencio"
+        },
+        {
+            "detail": "Labelled video for computer vision, including bounding boxes and object tracking (Nov 2025 \u2013 Jan 2026). Background only \u2014 same rule as above.",
+            "role": "Video Data Annotator",
+            "where": "Atlas Capture"
+        }
+    ],
+    "projects": [
+        {
+            "description": "Client website: Next.js (App Router) + TypeScript + Tailwind, on Vercel. Real client identity, logo and address supplied by the client. TODO \u2014 add the live URL and the exact parts you built.",
+            "name": "RCCG Desire of Nations Church website (client project)",
+            "stack": [
+                "Next.js",
+                "TypeScript",
+                "Tailwind CSS",
+                "Vercel"
+            ],
+            "url": "TODO \u2014 live URL or GitHub repo URL"
+        },
+        {
+            "description": "TODO \u2014 add 2-3 real projects here: name, what it does, your stack, a link, and ONE real result (users, performance improvement, shipped date). No invented metrics.",
+            "name": "TODO \u2014 your project name",
+            "stack": [
+                "TODO"
+            ],
+            "url": "TODO"
+        }
+    ],
+    "salary": {
+        "currency": "USD",
+        "expectation": "TODO \u2014 e.g. '$70,000 \u2013 $90,000' or 'Open, depending on role and benefits'. Never leave a made-up number here.",
+        "note": "TODO \u2014 any note, e.g. 'Open to discussion for the right remote role'"
+    },
+    "skills": [
+        {
+            "level": "Strong",
+            "name": "JavaScript",
+            "verified": true
+        },
+        {
+            "level": "Strong",
+            "name": "HTML",
+            "verified": true
+        },
+        {
+            "level": "Strong",
+            "name": "CSS",
+            "verified": true
+        },
+        {
+            "level": "Strong",
+            "name": "Responsive Design",
+            "verified": true
+        },
+        {
+            "level": "Strong",
+            "name": "UI Evaluation",
+            "verified": true
+        },
+        {
+            "level": "Strong",
+            "name": "UX Evaluation",
+            "verified": true
+        },
+        {
+            "level": "Working",
+            "name": "React",
+            "verified": true
+        },
+        {
+            "level": "Working",
+            "name": "TypeScript",
+            "verified": true
+        },
+        {
+            "level": "Working",
+            "name": "Next.js",
+            "verified": true
+        },
+        {
+            "level": "Working",
+            "name": "Tailwind CSS",
+            "verified": true
+        },
+        {
+            "level": "Working",
+            "name": "Accessibility",
+            "verified": true
+        },
+        {
+            "level": "Working",
+            "name": "Git",
+            "verified": true
+        },
+        {
+            "level": "Working",
+            "name": "GitHub",
+            "verified": true
+        }
+    ],
+    "standard_answers": {
+        "eligible_to_work_remotely_from_nigeria": "TODO \u2014 answer truthfully, e.g. 'Yes \u2014 I am based in Lagos, Nigeria and work remotely.'",
+        "open_to_relocation": "TODO \u2014 Yes / No",
+        "preferred_work_mode": "Remote",
+        "willing_to_work_us_hours": "TODO \u2014 e.g. 'Yes, I can overlap US Eastern / Central hours' \u2014 only if true, and say how many hours of overlap."
+    }
+}

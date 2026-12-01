@@ -1,0 +1,170 @@
+[
+  {
+    "question": "What is your full name?",
+    "answer": "Abiodun Alabi",
+    "source": "profile.identity.name",
+    "confidence": "verified",
+    "needs_review": false
+  },
+  {
+    "question": "What is your email address?",
+    "answer": "TODO — your email address",
+    "source": "profile.identity.email",
+    "confidence": "needs_review",
+    "needs_review": true
+  },
+  {
+    "question": "What is your phone number?",
+    "answer": "TODO — your phone number, with country code",
+    "source": "profile.identity.phone",
+    "confidence": "needs_review",
+    "needs_review": true
+  },
+  {
+    "question": "Where are you based?",
+    "answer": "Lagos, Nigeria (Timezone: Africa/Lagos (WAT, UTC+1))",
+    "source": "profile.identity.location",
+    "confidence": "verified",
+    "needs_review": false
+  },
+  {
+    "question": "Are you authorised to work in the United States?",
+    "answer": "TODO — e.g. 'Not authorised to work in the US; applying for fully remote roles performed from Nigeria' — fill in truthfully. Do NOT claim US work authorisation you do not have.",
+    "source": "profile.availability.work_authorisation.united_states",
+    "confidence": "needs_review",
+    "needs_review": true
+  },
+  {
+    "question": "Will you now or in the future require visa sponsorship to work in the US?",
+    "answer": "TODO — Yes / No, truthfully",
+    "source": "profile.availability.work_authorisation.requires_sponsorship_now_or_future",
+    "confidence": "needs_review",
+    "needs_review": true
+  },
+  {
+    "question": "What is your current work authorisation status?",
+    "answer": "nigeria: TODO — fill in availability.work_authorisation.nigeria; requires_sponsorship_now_or_future: TODO — fill in availability.work_authorisation.requires_sponsorship_now_or_future; united_states: TODO — fill in availability.work_authorisation.united_states",
+    "source": "profile.availability.work_authorisation",
+    "confidence": "needs_review",
+    "needs_review": true
+  },
+  {
+    "question": "Are you open to fully remote work?",
+    "answer": "Yes — I work fully remotely from Lagos, Nigeria.",
+    "source": "profile.standard_answers.preferred_work_mode",
+    "confidence": "verified",
+    "needs_review": false
+  },
+  {
+    "question": "Can you work US business hours / overlap with a US team?",
+    "answer": "TODO — e.g. 'Yes, I can overlap US Eastern / Central hours' — only if true, and say how many hours of overlap.",
+    "source": "profile.standard_answers.willing_to_work_us_hours",
+    "confidence": "needs_review",
+    "needs_review": true
+  },
+  {
+    "question": "Are you open to relocation?",
+    "answer": "TODO — Yes / No",
+    "source": "profile.standard_answers.open_to_relocation",
+    "confidence": "needs_review",
+    "needs_review": true
+  },
+  {
+    "question": "What are your salary expectations?",
+    "answer": "TODO — fill in salary.expectation in profile/profile.json",
+    "source": "profile.salary.expectation",
+    "confidence": "needs_review",
+    "needs_review": true
+  },
+  {
+    "question": "When can you start?",
+    "answer": "TODO — e.g. 'Immediately'",
+    "source": "profile.availability.start_date",
+    "confidence": "needs_review",
+    "needs_review": true
+  },
+  {
+    "question": "What is your notice period?",
+    "answer": "TODO — e.g. 'Available immediately' or '2 weeks notice'",
+    "source": "profile.availability.notice_period",
+    "confidence": "needs_review",
+    "needs_review": true
+  },
+  {
+    "question": "How many years of experience do you have as a Frontend Developer?",
+    "answer": "2 years 2 months as a Frontend Developer (Freelance, since October 2024).",
+    "source": "profile.experience[0] (computed from start date)",
+    "confidence": "verified",
+    "needs_review": false
+  },
+  {
+    "question": "How many years have you worked with React?",
+    "answer": "TODO — add React years to the profile before answering this. React is listed as a Working skill backed by client/project work, but no year count is verified.",
+    "source": "profile.skills (React) — years NOT verified",
+    "confidence": "needs_review",
+    "needs_review": true
+  },
+  {
+    "question": "How many years have you worked with TypeScript?",
+    "answer": "TODO — add TypeScript years to the profile before answering this. TypeScript is listed as a Working skill backed by client/project work, but no year count is verified.",
+    "source": "profile.skills (TypeScript) — years NOT verified",
+    "confidence": "needs_review",
+    "needs_review": true
+  },
+  {
+    "question": "What is your strongest skill?",
+    "answer": "JavaScript, HTML, CSS, Responsive Design, UI Evaluation, UX Evaluation — backed by real work in the profile.",
+    "source": "profile.skills (Strong, verified)",
+    "confidence": "verified",
+    "needs_review": false
+  },
+  {
+    "question": "Describe a project you are proud of.",
+    "answer": "RCCG Desire of Nations Church website (client project): Client website: Next.js (App Router) + TypeScript + Tailwind, 45 pages. Built the full site for the client — real name/address/logo supplied 25 Nov 2026, PR #1 merged to main 26 Nov 2026. Stack: Next.js, TypeScript, Tailwind CSS, Vercel.",
+    "source": "profile.projects",
+    "confidence": "verified",
+    "needs_review": false
+  },
+  {
+    "question": "What is your GitHub profile?",
+    "answer": "https://github.com/alabidavickie",
+    "source": "profile.evidence_links.github",
+    "confidence": "verified",
+    "needs_review": false
+  },
+  {
+    "question": "What is your LinkedIn profile?",
+    "answer": "TODO — https://www.linkedin.com/in/<username>",
+    "source": "profile.evidence_links.linkedin",
+    "confidence": "needs_review",
+    "needs_review": true
+  },
+  {
+    "question": "Do you have a portfolio website?",
+    "answer": "TODO — https://<your-portfolio>",
+    "source": "profile.evidence_links.portfolio",
+    "confidence": "needs_review",
+    "needs_review": true
+  },
+  {
+    "question": "Why are you interested in this role?",
+    "answer": "Honestly, no verified match to this role's listed requirements yet — see the ATS report. Do not use a generic interest statement for this application.",
+    "source": "per-job — tailored result",
+    "confidence": "verified",
+    "needs_review": false
+  },
+  {
+    "question": "Are you currently employed?",
+    "answer": "Frontend Developer at Freelance (October 2024 – Present).",
+    "source": "profile.experience[0]",
+    "confidence": "verified",
+    "needs_review": false
+  },
+  {
+    "question": "Do you have experience working with US-based clients or teams?",
+    "answer": "TODO — answer truthfully in the profile before using this. Do not claim US client work that is not documented.",
+    "source": "profile — NOT verified",
+    "confidence": "needs_review",
+    "needs_review": true
+  }
+]

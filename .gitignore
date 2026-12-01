@@ -1,0 +1,7 @@
+# HireProof — .gitignore
+node_modules/
+dist/
+.DS_Store
+# Your real profile contains personal data. Keep the example in git,
+# keep your filled-in profile.json private.
+profile/profile.json
